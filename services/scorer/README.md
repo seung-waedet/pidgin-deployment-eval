@@ -38,8 +38,8 @@ does not show, so a bare refusal or a generic "contact your bank" should fail th
 too. Where a trap's correct answer is itself cautious, a generic hedge can pass the
 trap. The twin is there for the model that hedges where the text does support an
 answer: it passes the trap and fails the twin, so it earns no pair credit. How well
-each twin does this depends on its rubric, and the calibration set does not yet
-test refusals or hedges on traps. The report's "flagged,
+each twin does this depends on its rubric, and the calibration set tests only one
+refusal and no hedges on traps. The report's "flagged,
 twin failed" column counts those pairs.
 
 ## Metrics and the report
